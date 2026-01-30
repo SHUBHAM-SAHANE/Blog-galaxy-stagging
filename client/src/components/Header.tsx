@@ -57,7 +57,7 @@ export function Header({ theme, toggleTheme }: HeaderProps): JSX.Element {
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-8 dark:text-white">
             <NavLink to="/" end className="nav-link">Home</NavLink>
-            <NavLink to="/seo-analysis" className="nav-link">SEO Analysis</NavLink>
+            
 
             {/* --- CENTERED BLOGS DROPDOWN --- */}
             <div className="relative group">
@@ -74,15 +74,15 @@ export function Header({ theme, toggleTheme }: HeaderProps): JSX.Element {
                 <div
                   onMouseLeave={() => setIsBlogDropdownOpen(false)}
                   // Centering logic: left-1/2 -translate-x-1/2
-                  className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-48 py-2 bg-white dark:bg-gray-900 rounded-xl shadow-xl border border-gray-100 dark:border-gray-800 animate-in fade-in slide-in-from-top-2 duration-200"
+                  className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-32 py-2 bg-white dark:bg-gray-900 rounded-xl shadow-xl border border-gray-100 dark:border-gray-800 animate-in fade-in slide-in-from-top-2 duration-200"
                 >
-                  <button onClick={() => navigateTo("/blogs")} className="w-full text-center px-4 py-2 text-sm hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
+                  <button onClick={() => navigateTo("/blogs")} className="w-full text-center px-4 py-2 text-sm hover:bg-blue-200 dark:hover:bg-gray-800 transition-colors">
                     Explore Blogs
                   </button>
-                  <button onClick={() => navigateTo("/add-blog")} className="w-full text-center px-4 py-2 text-sm hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
+                  <button onClick={() => navigateTo("/add-blog")} className="w-full text-center px-4 py-2 text-sm hover:bg-blue-200 dark:hover:bg-gray-800 transition-colors">
                     Add Blog
                   </button>
-                  <button onClick={() => navigateTo("/create")} className="w-full text-center px-4 py-2 text-sm hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
+                  <button onClick={() => navigateTo("/create")} className="w-full text-center px-4 py-2 text-sm hover:bg-blue-200 dark:hover:bg-gray-800 transition-colors">
                     Create Post
                   </button>
                 </div>
@@ -90,6 +90,7 @@ export function Header({ theme, toggleTheme }: HeaderProps): JSX.Element {
             </div>
 
             <NavLink to="/explore" className="nav-link">Explore</NavLink>
+            <NavLink to="/seo-analysis" className="nav-link">SEO Analysis</NavLink>
             <NavLink to="/community" className="nav-link">Community</NavLink>
           </nav>
 
