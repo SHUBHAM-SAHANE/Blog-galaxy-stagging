@@ -97,10 +97,10 @@ const resources = [
 
 const topContributors = [
   { name: 'Ganesh Wakchaure', points: 12500, badge: 'Expert', posts: 450 },
-  { name: 'Sanket khemnar', points: 11200, badge: 'Pro', posts: 389 },
-  { name: 'shubham sahane', points: 10800, badge: 'Expert', posts: 367 },
-  { name: 'Patil Om', points: 9500, badge: 'Pro', posts: 325 },
-  { name: 'ganesh gaikwad', points: 8900, badge: 'Active', posts: 298 },
+  { name: 'Shubham Sahane', points: 12450, badge: 'Expert', posts: 389 },
+  { name: 'Sanket Khemnar', points: 10800, badge: 'Pro', posts: 367 },
+  { name: 'Om Patil', points: 9500, badge: 'Pro', posts: 325 },
+  { name: 'Sushil Pandit', points: 8900, badge: 'Active', posts: 298 },
 ];
 
 export function Community({ theme, toggleTheme, setCurrentPage }) {
@@ -228,7 +228,7 @@ export function Community({ theme, toggleTheme, setCurrentPage }) {
                 className="lg:col-span-1"
               >
                 <div className="bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-lg border border-gray-200 dark:border-gray-700 sticky top-24">
-                  <div className="flex items-center gap-2 mb-6">
+                  <div className="flex items-center justify-between gap-2 mb-6">
                     <Trophy className="w-6 h-6 text-yellow-500" />
                     <h3 className="text-xl font-bold text-gray-900 dark:text-white">
                       Top Contributors
@@ -248,11 +248,11 @@ export function Community({ theme, toggleTheme, setCurrentPage }) {
                           </div>
                         </div>
                         <div className="flex-1 min-w-0">
-                          <div className="flex items-center gap-2">
+                          <div className="flex items-center justify-between gap-2">
                             <span className="font-semibold text-gray-900 dark:text-white truncate">
                               {contributor.name}
                             </span>
-                            <span className="px-2 py-0.5 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 text-xs rounded-full flex-shrink-0">
+                            <span className="px-2 w-12 text-center py-0.5 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 text-xs rounded-full flex-shrink-0">
                               {contributor.badge}
                             </span>
                           </div>
@@ -264,6 +264,7 @@ export function Community({ theme, toggleTheme, setCurrentPage }) {
                       </div>
                     ))}
                   </div>
+
                 </div>
               </motion.div>
             </div>
